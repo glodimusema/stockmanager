@@ -1,0 +1,10 @@
+com\example\stockmanager\repository\CustomerRepository.class
+com\example\stockmanager\repository\ProductRepository.class
+com\example\stockmanager\controller\CategoryController.class
+com\example\stockmanager\model\Customer.class
+com\example\stockmanager\repository\CategoryRepository.class
+com\example\stockmanager\controller\ProductController.class
+com\example\stockmanager\StockmanagerApplication.class
+com\example\stockmanager\controller\CustomerController.class
+com\example\stockmanager\model\Category.class
+com\example\stockmanager\model\Product.class
